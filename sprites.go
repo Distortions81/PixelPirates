@@ -68,7 +68,7 @@ func loadSprite(name string, sprite *spriteItem, demanded bool) {
 			doLog(true, false, "loadImage Failed: %v", err)
 			return
 		}
-		doLog(true, true, "loadSprite '"+name+"'")
+		doLog(true, true, "%s", "loadSprite '"+name+"'")
 	}
 	if err == nil {
 		sprite.image = image

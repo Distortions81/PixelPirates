@@ -65,7 +65,7 @@ func decodeAniJSON(data []byte) (animationData, error) {
 	}
 	if buf != "" {
 		doLog(true, true, "Parsing animation for: %v", root.Meta.Image)
-		doLog(true, true, buf)
+		doLog(true, true, "%s", buf)
 	}
 
 	// Extract and sort frame names based on the numerical part.
